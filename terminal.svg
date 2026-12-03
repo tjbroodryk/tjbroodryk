@@ -78,22 +78,22 @@
   <text x="32" y="148"><tspan class="ink-faint">+--------------------------+-----------------------+-----------+-------------+---------+----------+--------------+</tspan></text>
   <text x="32" y="172"><tspan class="ink-faint">|&#160;</tspan><tspan class="ink">REPO&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">WHAT&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">UPDATED&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;COMMITS</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">REVIEWS</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">COMMENTS</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">ROLE&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
   <text x="32" y="196"><tspan class="ink-faint">+--------------------------+-----------------------+-----------+-------------+---------+----------+--------------+</tspan></text>
-  <text x="32" y="220"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">herald&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">LLM&#160;prompt&#160;editor&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">22d&#160;ago&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;11/11</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;2</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">owner&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="244"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">ingot&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">memory&#160;for&#160;agents&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">8d&#160;ago&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;206/206</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;59</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">owner&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="268"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">crucible&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">durable&#160;agent&#160;harness</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">8d&#160;ago&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;247/247</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;6</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="292"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">toon-experiment&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">TOON&#160;vs&#160;JSON&#160;for&#160;LLMs</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">198d&#160;ago&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;1/1</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="316"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">forge&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">bun&#160;monorepo&#160;+&#160;mem&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">90d&#160;ago&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;7/7</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">owner&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="220"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">herald&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">LLM&#160;prompt&#160;editor&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">23d&#160;ago&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;11/11</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;2</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">owner&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="244"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">ingot&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">memory&#160;for&#160;agents&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">9d&#160;ago&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;206/206</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;59</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">owner&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="268"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">crucible&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">durable&#160;agent&#160;harness</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">9d&#160;ago&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;247/247</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;6</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="292"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">toon-experiment&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">TOON&#160;vs&#160;JSON&#160;for&#160;LLMs</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">199d&#160;ago&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;1/1</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="316"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">forge&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">bun&#160;monorepo&#160;+&#160;mem&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">91d&#160;ago&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;7/7</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">owner&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
   <text x="32" y="340"><tspan class="ink-faint">+--------------------------+-----------------------+-----------+-------------+---------+----------+--------------+</tspan></text>
   <text x="32" y="364"><tspan class="ink-faint">|&#160;</tspan><tspan class="ink group">cotera&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="388"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">cotera&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">TS&#160;monorepo&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="cilantro">today&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;4060/16485</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;3104</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;2715</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="412"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">website&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">cotera.co&#160;site&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="cilantro">1d&#160;ago&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;18/547</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;52</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;53</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="436"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">griddle&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">React&#160;data&#160;grid&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">85d&#160;ago&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;22/22</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;1</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="460"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">watchtower&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">observable&#160;viewmodels</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">96d&#160;ago&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;8/8</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;1</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="484"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">coco-snowflake&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">Snowflake&#160;native&#160;app&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">146d&#160;ago&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;1/1</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="508"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">modal_apps&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">Modal&#160;pipelines&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="cilantro">today&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;1/205</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;4</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;4</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="388"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">cotera&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">TS&#160;monorepo&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="cilantro">1d&#160;ago&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;4060/16485</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;3104</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;2715</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="412"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">website&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">cotera.co&#160;site&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="cilantro">2d&#160;ago&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;18/547</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;52</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;53</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="436"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">griddle&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">React&#160;data&#160;grid&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">86d&#160;ago&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;22/22</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;1</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="460"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">watchtower&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">observable&#160;viewmodels</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">97d&#160;ago&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;8/8</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;1</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="484"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">coco-snowflake&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">Snowflake&#160;native&#160;app&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">147d&#160;ago&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;1/1</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;0</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="508"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">modal_apps&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">Modal&#160;pipelines&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="cilantro">1d&#160;ago&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;1/205</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;4</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;4</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
   <text x="32" y="532"><tspan class="ink-faint">+--------------------------+-----------------------+-----------+-------------+---------+----------+--------------+</tspan></text>
   <text x="32" y="556"><tspan class="ink-faint">|&#160;</tspan><tspan class="ink group">omni&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
-  <text x="32" y="580"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">omni&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">Omni&#160;monorepo&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="cilantro">today&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;24/33750</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;70</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;107</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
+  <text x="32" y="580"><tspan class="ink-faint">|&#160;</tspan><tspan class="accent">omni&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">Omni&#160;monorepo&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="cilantro">today&#160;&#160;&#160;&#160;</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;26/33923</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;72</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink">&#160;&#160;&#160;&#160;&#160;112</tspan><tspan class="ink-faint">&#160;|&#160;</tspan><tspan class="ink-muted">maintainer&#160;&#160;</tspan><tspan class="ink-faint">&#160;|</tspan></text>
   <text x="32" y="604"><tspan class="ink-faint">+--------------------------+-----------------------+-----------+-------------+---------+----------+--------------+</tspan></text>
   <text x="32" y="628"></text>
   <text x="32" y="652"><tspan class="cilantro prompt">$&#160;</tspan><tspan class="ink">probe&#160;log&#160;--commits&#160;--per&#160;weekday&#160;--since&#160;90d</tspan></text>
@@ -103,64 +103,64 @@
   <text class="ink-muted tick" x="64" y="732" text-anchor="end">30</text>
   <line class="grid" x1="72" x2="989.6" y1="680" y2="680"/>
   <text class="ink-muted tick" x="64" y="684" text-anchor="end">60</text>
-  <path class="mark-1" d="M73.0 776.0V775.2Q73.0 771.2 77.0 771.2H81.3Q85.3 771.2 85.3 775.2V776.0Z"/>
-  <path class="mark-1" d="M87.3 776.0V757.6Q87.3 753.6 91.3 753.6H95.7Q99.7 753.6 99.7 757.6V776.0Z"/>
-  <path class="mark-1" d="M101.7 776.0V736.8Q101.7 732.8 105.7 732.8H110.0Q114.0 732.8 114.0 736.8V776.0Z"/>
-  <path class="mark-1" d="M116.0 776.0V744.8Q116.0 740.8 120.0 740.8H124.3Q128.3 740.8 128.3 744.8V776.0Z"/>
-  <path class="mark-1" d="M130.3 776.0V752.8Q130.3 748.8 134.3 748.8H138.7Q142.7 748.8 142.7 752.8V776.0Z"/>
-  <path class="mark-1" d="M144.7 776.0V772.0Q144.7 768.0 148.7 768.0H153.0Q157.0 768.0 157.0 772.0V776.0Z"/>
-  <path class="mark-1" d="M159.0 776.0V765.6Q159.0 761.6 163.0 761.6H167.4Q171.4 761.6 171.4 765.6V776.0Z"/>
-  <path class="mark-1" d="M173.4 776.0V748.0Q173.4 744.0 177.4 744.0H181.7Q185.7 744.0 185.7 748.0V776.0Z"/>
-  <path class="mark-1" d="M187.7 776.0V752.8Q187.7 748.8 191.7 748.8H196.0Q200.0 748.8 200.0 752.8V776.0Z"/>
-  <path class="mark-1" d="M202.0 776.0V732.0Q202.0 728.0 206.0 728.0H210.4Q214.4 728.0 214.4 732.0V776.0Z"/>
-  <path class="mark-1" d="M216.4 776.0V775.2Q216.4 771.2 220.4 771.2H224.7Q228.7 771.2 228.7 775.2V776.0Z"/>
-  <path class="mark-1" d="M230.7 776.0V733.6Q230.7 729.6 234.7 729.6H239.1Q243.1 729.6 243.1 733.6V776.0Z"/>
-  <path class="mark-1" d="M245.1 776.0V746.4Q245.1 742.4 249.1 742.4H253.4Q257.4 742.4 257.4 746.4V776.0Z"/>
-  <path class="mark-1" d="M259.4 776.0V772.0Q259.4 768.0 263.4 768.0H267.7Q271.7 768.0 271.7 772.0V776.0Z"/>
-  <path class="mark-1" d="M273.7 776.0V746.4Q273.7 742.4 277.7 742.4H282.1Q286.1 742.4 286.1 746.4V776.0Z"/>
-  <path class="mark-1" d="M288.1 776.0V770.4Q288.1 766.4 292.1 766.4H296.4Q300.4 766.4 300.4 770.4V776.0Z"/>
-  <path class="mark-1" d="M302.4 776.0V751.2Q302.4 747.2 306.4 747.2H310.7Q314.7 747.2 314.7 751.2V776.0Z"/>
-  <path class="mark-1" d="M316.7 776.0V765.6Q316.7 761.6 320.7 761.6H325.1Q329.1 761.6 329.1 765.6V776.0Z"/>
-  <path class="mark-1" d="M331.1 776.0V751.2Q331.1 747.2 335.1 747.2H339.4Q343.4 747.2 343.4 751.2V776.0Z"/>
-  <path class="mark-1" d="M345.4 776.0V767.2Q345.4 763.2 349.4 763.2H353.8Q357.8 763.2 357.8 767.2V776.0Z"/>
-  <path class="mark-1" d="M359.8 776.0V773.6Q359.8 769.6 363.8 769.6H368.1Q372.1 769.6 372.1 773.6V776.0Z"/>
-  <path class="mark-1" d="M374.1 776.0V776.0Q374.1 772.8 377.3 772.8H383.2Q386.4 772.8 386.4 776.0V776.0Z"/>
-  <path class="mark-1" d="M388.4 776.0V775.2Q388.4 771.2 392.4 771.2H396.8Q400.8 771.2 400.8 775.2V776.0Z"/>
-  <path class="mark-1" d="M402.8 776.0V776.0Q402.8 772.8 406.0 772.8H411.9Q415.1 772.8 415.1 776.0V776.0Z"/>
-  <path class="mark-1" d="M417.1 776.0V770.4Q417.1 766.4 421.1 766.4H425.4Q429.4 766.4 429.4 770.4V776.0Z"/>
-  <path class="mark-1" d="M431.4 776.0V768.8Q431.4 764.8 435.4 764.8H439.8Q443.8 764.8 443.8 768.8V776.0Z"/>
-  <path class="mark-1" d="M445.8 776.0V695.2Q445.8 691.2 449.8 691.2H454.1Q458.1 691.2 458.1 695.2V776.0Z"/>
-  <text class="ink value" x="451.9" y="686.2" text-anchor="middle">53</text>
-  <path class="mark-1" d="M460.1 776.0V759.2Q460.1 755.2 464.1 755.2H468.4Q472.4 755.2 472.4 759.2V776.0Z"/>
-  <path class="mark-1" d="M474.4 776.0V716.0Q474.4 712.0 478.4 712.0H482.8Q486.8 712.0 486.8 716.0V776.0Z"/>
-  <path class="mark-1" d="M488.8 776.0V701.6Q488.8 697.6 492.8 697.6H497.1Q501.1 697.6 501.1 701.6V776.0Z"/>
-  <path class="mark-1" d="M503.1 776.0V751.2Q503.1 747.2 507.1 747.2H511.5Q515.5 747.2 515.5 751.2V776.0Z"/>
-  <path class="mark-1" d="M517.5 776.0V722.4Q517.5 718.4 521.5 718.4H525.8Q529.8 718.4 529.8 722.4V776.0Z"/>
-  <path class="mark-1" d="M531.8 776.0V740.0Q531.8 736.0 535.8 736.0H540.1Q544.1 736.0 544.1 740.0V776.0Z"/>
-  <path class="mark-1" d="M546.1 776.0V767.2Q546.1 763.2 550.1 763.2H554.5Q558.5 763.2 558.5 767.2V776.0Z"/>
-  <path class="mark-1" d="M560.5 776.0V772.0Q560.5 768.0 564.5 768.0H568.8Q572.8 768.0 572.8 772.0V776.0Z"/>
-  <path class="mark-1" d="M574.8 776.0V775.2Q574.8 771.2 578.8 771.2H583.1Q587.1 771.2 587.1 775.2V776.0Z"/>
-  <path class="mark-1" d="M589.1 776.0V776.0Q589.1 772.8 592.4 772.8H598.3Q601.5 772.8 601.5 776.0V776.0Z"/>
-  <path class="mark-1" d="M603.5 776.0V773.6Q603.5 769.6 607.5 769.6H611.8Q615.8 769.6 615.8 773.6V776.0Z"/>
-  <path class="mark-1" d="M617.8 776.0V776.0Q617.8 774.4 619.4 774.4H628.6Q630.2 774.4 630.2 776.0V776.0Z"/>
-  <path class="mark-1" d="M632.2 776.0V775.2Q632.2 771.2 636.2 771.2H640.5Q644.5 771.2 644.5 775.2V776.0Z"/>
-  <path class="mark-1" d="M646.5 776.0V764.0Q646.5 760.0 650.5 760.0H654.8Q658.8 760.0 658.8 764.0V776.0Z"/>
-  <path class="mark-1" d="M660.8 776.0V759.2Q660.8 755.2 664.8 755.2H669.2Q673.2 755.2 673.2 759.2V776.0Z"/>
-  <path class="mark-1" d="M675.2 776.0V775.2Q675.2 771.2 679.2 771.2H683.5Q687.5 771.2 687.5 775.2V776.0Z"/>
-  <path class="mark-1" d="M689.5 776.0V776.0Q689.5 774.4 691.1 774.4H700.3Q701.9 774.4 701.9 776.0V776.0Z"/>
-  <path class="mark-1" d="M703.9 776.0V762.4Q703.9 758.4 707.9 758.4H712.2Q716.2 758.4 716.2 762.4V776.0Z"/>
-  <path class="mark-1" d="M718.2 776.0V776.0Q718.2 772.8 721.4 772.8H727.3Q730.5 772.8 730.5 776.0V776.0Z"/>
-  <path class="mark-1" d="M732.5 776.0V773.6Q732.5 769.6 736.5 769.6H740.9Q744.9 769.6 744.9 773.6V776.0Z"/>
-  <path class="mark-1" d="M761.2 776.0V776.0Q761.2 774.4 762.8 774.4H771.9Q773.5 774.4 773.5 776.0V776.0Z"/>
-  <path class="mark-1" d="M775.5 776.0V775.2Q775.5 771.2 779.5 771.2H783.9Q787.9 771.2 787.9 775.2V776.0Z"/>
-  <path class="mark-1" d="M789.9 776.0V776.0Q789.9 772.8 793.1 772.8H799.0Q802.2 772.8 802.2 776.0V776.0Z"/>
-  <path class="mark-1" d="M804.2 776.0V775.2Q804.2 771.2 808.2 771.2H812.5Q816.5 771.2 816.5 775.2V776.0Z"/>
-  <path class="mark-1" d="M832.9 776.0V775.2Q832.9 771.2 836.9 771.2H841.2Q845.2 771.2 845.2 775.2V776.0Z"/>
-  <path class="mark-1" d="M847.2 776.0V772.0Q847.2 768.0 851.2 768.0H855.6Q859.6 768.0 859.6 772.0V776.0Z"/>
-  <path class="mark-1" d="M890.2 776.0V776.0Q890.2 774.4 891.8 774.4H901.0Q902.6 774.4 902.6 776.0V776.0Z"/>
-  <path class="mark-1" d="M947.6 776.0V776.0Q947.6 772.8 950.8 772.8H956.7Q959.9 772.8 959.9 776.0V776.0Z"/>
-  <text x="72" y="796" class="ink-muted">Sep&#160;4</text>
-  <text x="530.8" y="796" text-anchor="middle" class="ink-muted">650&#160;commits&#160;·&#160;peak&#160;53/day</text>
+  <path class="mark-1" d="M73.0 776.0V757.6Q73.0 753.6 77.0 753.6H81.3Q85.3 753.6 85.3 757.6V776.0Z"/>
+  <path class="mark-1" d="M87.3 776.0V736.8Q87.3 732.8 91.3 732.8H95.7Q99.7 732.8 99.7 736.8V776.0Z"/>
+  <path class="mark-1" d="M101.7 776.0V744.8Q101.7 740.8 105.7 740.8H110.0Q114.0 740.8 114.0 744.8V776.0Z"/>
+  <path class="mark-1" d="M116.0 776.0V752.8Q116.0 748.8 120.0 748.8H124.3Q128.3 748.8 128.3 752.8V776.0Z"/>
+  <path class="mark-1" d="M130.3 776.0V772.0Q130.3 768.0 134.3 768.0H138.7Q142.7 768.0 142.7 772.0V776.0Z"/>
+  <path class="mark-1" d="M144.7 776.0V765.6Q144.7 761.6 148.7 761.6H153.0Q157.0 761.6 157.0 765.6V776.0Z"/>
+  <path class="mark-1" d="M159.0 776.0V748.0Q159.0 744.0 163.0 744.0H167.4Q171.4 744.0 171.4 748.0V776.0Z"/>
+  <path class="mark-1" d="M173.4 776.0V752.8Q173.4 748.8 177.4 748.8H181.7Q185.7 748.8 185.7 752.8V776.0Z"/>
+  <path class="mark-1" d="M187.7 776.0V732.0Q187.7 728.0 191.7 728.0H196.0Q200.0 728.0 200.0 732.0V776.0Z"/>
+  <path class="mark-1" d="M202.0 776.0V775.2Q202.0 771.2 206.0 771.2H210.4Q214.4 771.2 214.4 775.2V776.0Z"/>
+  <path class="mark-1" d="M216.4 776.0V733.6Q216.4 729.6 220.4 729.6H224.7Q228.7 729.6 228.7 733.6V776.0Z"/>
+  <path class="mark-1" d="M230.7 776.0V746.4Q230.7 742.4 234.7 742.4H239.1Q243.1 742.4 243.1 746.4V776.0Z"/>
+  <path class="mark-1" d="M245.1 776.0V772.0Q245.1 768.0 249.1 768.0H253.4Q257.4 768.0 257.4 772.0V776.0Z"/>
+  <path class="mark-1" d="M259.4 776.0V746.4Q259.4 742.4 263.4 742.4H267.7Q271.7 742.4 271.7 746.4V776.0Z"/>
+  <path class="mark-1" d="M273.7 776.0V770.4Q273.7 766.4 277.7 766.4H282.1Q286.1 766.4 286.1 770.4V776.0Z"/>
+  <path class="mark-1" d="M288.1 776.0V751.2Q288.1 747.2 292.1 747.2H296.4Q300.4 747.2 300.4 751.2V776.0Z"/>
+  <path class="mark-1" d="M302.4 776.0V765.6Q302.4 761.6 306.4 761.6H310.7Q314.7 761.6 314.7 765.6V776.0Z"/>
+  <path class="mark-1" d="M316.7 776.0V751.2Q316.7 747.2 320.7 747.2H325.1Q329.1 747.2 329.1 751.2V776.0Z"/>
+  <path class="mark-1" d="M331.1 776.0V767.2Q331.1 763.2 335.1 763.2H339.4Q343.4 763.2 343.4 767.2V776.0Z"/>
+  <path class="mark-1" d="M345.4 776.0V773.6Q345.4 769.6 349.4 769.6H353.8Q357.8 769.6 357.8 773.6V776.0Z"/>
+  <path class="mark-1" d="M359.8 776.0V776.0Q359.8 772.8 363.0 772.8H368.9Q372.1 772.8 372.1 776.0V776.0Z"/>
+  <path class="mark-1" d="M374.1 776.0V775.2Q374.1 771.2 378.1 771.2H382.4Q386.4 771.2 386.4 775.2V776.0Z"/>
+  <path class="mark-1" d="M388.4 776.0V776.0Q388.4 772.8 391.6 772.8H397.6Q400.8 772.8 400.8 776.0V776.0Z"/>
+  <path class="mark-1" d="M402.8 776.0V770.4Q402.8 766.4 406.8 766.4H411.1Q415.1 766.4 415.1 770.4V776.0Z"/>
+  <path class="mark-1" d="M417.1 776.0V768.8Q417.1 764.8 421.1 764.8H425.4Q429.4 764.8 429.4 768.8V776.0Z"/>
+  <path class="mark-1" d="M431.4 776.0V695.2Q431.4 691.2 435.4 691.2H439.8Q443.8 691.2 443.8 695.2V776.0Z"/>
+  <text class="ink value" x="437.6" y="686.2" text-anchor="middle">53</text>
+  <path class="mark-1" d="M445.8 776.0V759.2Q445.8 755.2 449.8 755.2H454.1Q458.1 755.2 458.1 759.2V776.0Z"/>
+  <path class="mark-1" d="M460.1 776.0V716.0Q460.1 712.0 464.1 712.0H468.4Q472.4 712.0 472.4 716.0V776.0Z"/>
+  <path class="mark-1" d="M474.4 776.0V701.6Q474.4 697.6 478.4 697.6H482.8Q486.8 697.6 486.8 701.6V776.0Z"/>
+  <path class="mark-1" d="M488.8 776.0V751.2Q488.8 747.2 492.8 747.2H497.1Q501.1 747.2 501.1 751.2V776.0Z"/>
+  <path class="mark-1" d="M503.1 776.0V722.4Q503.1 718.4 507.1 718.4H511.5Q515.5 718.4 515.5 722.4V776.0Z"/>
+  <path class="mark-1" d="M517.5 776.0V740.0Q517.5 736.0 521.5 736.0H525.8Q529.8 736.0 529.8 740.0V776.0Z"/>
+  <path class="mark-1" d="M531.8 776.0V767.2Q531.8 763.2 535.8 763.2H540.1Q544.1 763.2 544.1 767.2V776.0Z"/>
+  <path class="mark-1" d="M546.1 776.0V772.0Q546.1 768.0 550.1 768.0H554.5Q558.5 768.0 558.5 772.0V776.0Z"/>
+  <path class="mark-1" d="M560.5 776.0V775.2Q560.5 771.2 564.5 771.2H568.8Q572.8 771.2 572.8 775.2V776.0Z"/>
+  <path class="mark-1" d="M574.8 776.0V776.0Q574.8 772.8 578.0 772.8H583.9Q587.1 772.8 587.1 776.0V776.0Z"/>
+  <path class="mark-1" d="M589.1 776.0V773.6Q589.1 769.6 593.1 769.6H597.5Q601.5 769.6 601.5 773.6V776.0Z"/>
+  <path class="mark-1" d="M603.5 776.0V776.0Q603.5 774.4 605.1 774.4H614.2Q615.8 774.4 615.8 776.0V776.0Z"/>
+  <path class="mark-1" d="M617.8 776.0V775.2Q617.8 771.2 621.8 771.2H626.2Q630.2 771.2 630.2 775.2V776.0Z"/>
+  <path class="mark-1" d="M632.2 776.0V764.0Q632.2 760.0 636.2 760.0H640.5Q644.5 760.0 644.5 764.0V776.0Z"/>
+  <path class="mark-1" d="M646.5 776.0V759.2Q646.5 755.2 650.5 755.2H654.8Q658.8 755.2 658.8 759.2V776.0Z"/>
+  <path class="mark-1" d="M660.8 776.0V775.2Q660.8 771.2 664.8 771.2H669.2Q673.2 771.2 673.2 775.2V776.0Z"/>
+  <path class="mark-1" d="M675.2 776.0V776.0Q675.2 774.4 676.8 774.4H685.9Q687.5 774.4 687.5 776.0V776.0Z"/>
+  <path class="mark-1" d="M689.5 776.0V762.4Q689.5 758.4 693.5 758.4H697.9Q701.9 758.4 701.9 762.4V776.0Z"/>
+  <path class="mark-1" d="M703.9 776.0V776.0Q703.9 772.8 707.1 772.8H713.0Q716.2 772.8 716.2 776.0V776.0Z"/>
+  <path class="mark-1" d="M718.2 776.0V773.6Q718.2 769.6 722.2 769.6H726.5Q730.5 769.6 730.5 773.6V776.0Z"/>
+  <path class="mark-1" d="M746.9 776.0V776.0Q746.9 774.4 748.5 774.4H757.6Q759.2 774.4 759.2 776.0V776.0Z"/>
+  <path class="mark-1" d="M761.2 776.0V775.2Q761.2 771.2 765.2 771.2H769.5Q773.5 771.2 773.5 775.2V776.0Z"/>
+  <path class="mark-1" d="M775.5 776.0V776.0Q775.5 772.8 778.7 772.8H784.7Q787.9 772.8 787.9 776.0V776.0Z"/>
+  <path class="mark-1" d="M789.9 776.0V775.2Q789.9 771.2 793.9 771.2H798.2Q802.2 771.2 802.2 775.2V776.0Z"/>
+  <path class="mark-1" d="M818.6 776.0V775.2Q818.6 771.2 822.6 771.2H826.9Q830.9 771.2 830.9 775.2V776.0Z"/>
+  <path class="mark-1" d="M832.9 776.0V772.0Q832.9 768.0 836.9 768.0H841.2Q845.2 768.0 845.2 772.0V776.0Z"/>
+  <path class="mark-1" d="M875.9 776.0V776.0Q875.9 774.4 877.5 774.4H886.6Q888.2 774.4 888.2 776.0V776.0Z"/>
+  <path class="mark-1" d="M933.3 776.0V776.0Q933.3 772.8 936.5 772.8H942.4Q945.6 772.8 945.6 776.0V776.0Z"/>
+  <path class="mark-1" d="M961.9 776.0V776.0Q961.9 772.8 965.1 772.8H971.1Q974.3 772.8 974.3 776.0V776.0Z"/>
+  <text x="72" y="796" class="ink-muted">Sep&#160;7</text>
+  <text x="530.8" y="796" text-anchor="middle" class="ink-muted">649&#160;commits&#160;·&#160;peak&#160;53/day</text>
   <text x="989.6" y="796" text-anchor="end" class="ink-muted">today</text>
   <text x="32" y="844"><tspan class="cilantro prompt">$&#160;</tspan><tspan class="ink">probe&#160;log&#160;--tokens&#160;--per&#160;day&#160;--since&#160;90d</tspan></text>
   <line class="baseline" x1="72" x2="989.6" y1="968" y2="968"/>
@@ -169,64 +169,64 @@
   <text class="ink-muted tick" x="64" y="924" text-anchor="end">600M</text>
   <line class="grid" x1="72" x2="989.6" y1="872" y2="872"/>
   <text class="ink-muted tick" x="64" y="876" text-anchor="end">1.2B</text>
-  <path class="mark-1" d="M358.5 968.0V966.9H366.7V968.0Z"/>
-  <path class="mark-2" d="M358.5 966.9V966.9Q358.5 966.9 358.5 966.9H366.6Q366.7 966.9 366.7 966.9V966.9Z"/>
-  <path class="mark-1" d="M399.3 968.0V966.7H407.5V968.0Z"/>
-  <path class="mark-2" d="M399.3 966.7V966.7Q399.3 966.7 399.3 966.7H407.4Q407.5 966.7 407.5 966.7V966.7Z"/>
-  <path class="mark-1" d="M409.5 968.0V955.2H417.6V968.0Z"/>
-  <path class="mark-2" d="M409.5 955.2V955.2Q409.5 954.9 409.7 954.9H417.4Q417.6 954.9 417.6 955.2V955.2Z"/>
-  <path class="mark-1" d="M419.6 968.0V886.5H427.8V968.0Z"/>
-  <path class="mark-2" d="M419.6 886.5V886.5Q419.6 885.9 420.3 885.9H427.2Q427.8 885.9 427.8 886.5V886.5Z"/>
-  <text class="ink value" x="423.7" y="880.92835416" text-anchor="middle">1B</text>
-  <path class="mark-1" d="M429.8 968.0V931.3H438.0V968.0Z"/>
-  <path class="mark-2" d="M429.8 931.3V931.3Q429.8 931.0 430.2 931.0H437.7Q438.0 931.0 438.0 931.3V931.3Z"/>
-  <path class="mark-1" d="M450.2 968.0V959.4H458.4V968.0Z"/>
-  <path class="mark-2" d="M450.2 959.4V959.4Q450.2 959.3 450.4 959.3H458.3Q458.4 959.3 458.4 959.4V959.4Z"/>
-  <path class="mark-1" d="M460.4 968.0V886.6H468.6V968.0Z"/>
-  <path class="mark-2" d="M460.4 886.6V886.6Q460.4 886.0 461.1 886.0H468.0Q468.6 886.0 468.6 886.6V886.6Z"/>
-  <path class="mark-1" d="M470.6 968.0V902.9H478.8V968.0Z"/>
-  <path class="mark-2" d="M470.6 902.9V902.9Q470.6 902.6 470.9 902.6H478.5Q478.8 902.6 478.8 902.9V902.9Z"/>
-  <path class="mark-1" d="M480.8 968.0V918.8H489.0V968.0Z"/>
-  <path class="mark-2" d="M480.8 918.8V918.8Q480.8 918.3 481.3 918.3H488.5Q489.0 918.3 489.0 918.8V918.8Z"/>
-  <path class="mark-1" d="M491.0 968.0V904.3H499.2V968.0Z"/>
-  <path class="mark-2" d="M491.0 904.3V904.3Q491.0 903.8 491.5 903.8H498.7Q499.2 903.8 499.2 904.3V904.3Z"/>
-  <path class="mark-1" d="M501.2 968.0V919.5H509.4V968.0Z"/>
-  <path class="mark-2" d="M501.2 919.5V919.5Q501.2 919.0 501.8 919.0H508.8Q509.4 919.0 509.4 919.5V919.5Z"/>
-  <path class="mark-1" d="M521.6 968.0V966.5H529.8V968.0Z"/>
-  <path class="mark-2" d="M521.6 966.5V966.5Q521.6 966.3 521.8 966.3H529.6Q529.8 966.3 529.8 966.5V966.5Z"/>
-  <path class="mark-1" d="M531.8 968.0V933.8H540.0V968.0Z"/>
-  <path class="mark-2" d="M531.8 933.8V933.8Q531.8 933.5 532.1 933.5H539.7Q540.0 933.5 540.0 933.8V933.8Z"/>
-  <path class="mark-1" d="M542.0 968.0V936.4H550.2V968.0Z"/>
-  <path class="mark-2" d="M542.0 936.4V936.4Q542.0 936.1 542.4 936.1H549.8Q550.2 936.1 550.2 936.4V936.4Z"/>
-  <path class="mark-1" d="M552.2 968.0V947.3H560.4V968.0Z"/>
-  <path class="mark-2" d="M552.2 947.3V947.3Q552.2 947.1 552.4 947.1H560.2Q560.4 947.1 560.4 947.3V947.3Z"/>
-  <path class="mark-1" d="M562.4 968.0V925.7H570.6V968.0Z"/>
-  <path class="mark-2" d="M562.4 925.7V925.7Q562.4 925.3 562.8 925.3H570.2Q570.6 925.3 570.6 925.7V925.7Z"/>
-  <path class="mark-1" d="M572.6 968.0V966.0H580.8V968.0Z"/>
-  <path class="mark-2" d="M572.6 966.0V966.0Q572.6 965.9 572.6 965.9H580.7Q580.8 965.9 580.8 966.0V966.0Z"/>
-  <path class="mark-1" d="M603.2 968.0V966.5H611.4V968.0Z"/>
-  <path class="mark-2" d="M603.2 966.5V966.5Q603.2 966.4 603.2 966.4H611.3Q611.4 966.4 611.4 966.5V966.5Z"/>
-  <path class="mark-1" d="M613.4 968.0V953.1H621.6V968.0Z"/>
-  <path class="mark-2" d="M613.4 953.1V953.1Q613.4 952.9 613.6 952.9H621.3Q621.6 952.9 621.6 953.1V953.1Z"/>
-  <path class="mark-1" d="M623.6 968.0V961.6H631.8V968.0Z"/>
-  <path class="mark-2" d="M623.6 961.6V961.6Q623.6 961.4 623.7 961.4H631.6Q631.8 961.4 631.8 961.6V961.6Z"/>
-  <path class="mark-1" d="M633.8 968.0V962.1H642.0V968.0Z"/>
-  <path class="mark-2" d="M633.8 962.1V962.1Q633.8 962.0 633.9 962.0H641.8Q642.0 962.0 642.0 962.1V962.1Z"/>
-  <path class="mark-1" d="M644.0 968.0V958.7H652.1V968.0Z"/>
-  <path class="mark-2" d="M644.0 958.7V958.7Q644.0 958.6 644.1 958.6H652.0Q652.1 958.6 652.1 958.7V958.7Z"/>
-  <path class="mark-1" d="M664.3 968.0V964.7H672.5V968.0Z"/>
-  <path class="mark-2" d="M664.3 964.7V964.7Q664.3 964.6 664.4 964.6H672.4Q672.5 964.6 672.5 964.7V964.7Z"/>
-  <path class="mark-1" d="M674.5 968.0V946.5H682.7V968.0Z"/>
-  <path class="mark-2" d="M674.5 946.5V946.5Q674.5 946.4 674.7 946.4H682.6Q682.7 946.4 682.7 946.5V946.5Z"/>
-  <path class="mark-1" d="M684.7 968.0V941.9H692.9V968.0Z"/>
-  <path class="mark-2" d="M684.7 941.9V941.9Q684.7 941.4 685.2 941.4H692.5Q692.9 941.4 692.9 941.9V941.9Z"/>
-  <path class="mark-1" d="M694.9 968.0V953.3H703.1V968.0Z"/>
-  <path class="mark-2" d="M694.9 953.3V953.3Q694.9 953.0 695.2 953.0H702.8Q703.1 953.0 703.1 953.3V953.3Z"/>
-  <path class="mark-1" d="M705.1 968.0V951.9H713.3V968.0Z"/>
-  <path class="mark-2" d="M705.1 951.9V951.9Q705.1 951.7 705.3 951.7H713.2Q713.3 951.7 713.3 951.9V951.9Z"/>
-  <path class="mark-1" d="M715.3 968.0V964.7H723.5V968.0Z"/>
-  <path class="mark-2" d="M715.3 964.7V964.7Q715.3 964.6 715.4 964.6H723.5Q723.5 964.6 723.5 964.7V964.7Z"/>
-  <text x="72" y="988" class="ink-muted">Sep&#160;4</text>
+  <path class="mark-1" d="M348.3 968.0V966.9H356.5V968.0Z"/>
+  <path class="mark-2" d="M348.3 966.9V966.9Q348.3 966.9 348.3 966.9H356.4Q356.5 966.9 356.5 966.9V966.9Z"/>
+  <path class="mark-1" d="M389.1 968.0V966.7H397.3V968.0Z"/>
+  <path class="mark-2" d="M389.1 966.7V966.7Q389.1 966.7 389.1 966.7H397.2Q397.3 966.7 397.3 966.7V966.7Z"/>
+  <path class="mark-1" d="M399.3 968.0V955.2H407.5V968.0Z"/>
+  <path class="mark-2" d="M399.3 955.2V955.2Q399.3 954.9 399.5 954.9H407.2Q407.5 954.9 407.5 955.2V955.2Z"/>
+  <path class="mark-1" d="M409.5 968.0V886.5H417.6V968.0Z"/>
+  <path class="mark-2" d="M409.5 886.5V886.5Q409.5 885.9 410.1 885.9H417.0Q417.6 885.9 417.6 886.5V886.5Z"/>
+  <text class="ink value" x="413.6" y="880.92835416" text-anchor="middle">1B</text>
+  <path class="mark-1" d="M419.6 968.0V931.3H427.8V968.0Z"/>
+  <path class="mark-2" d="M419.6 931.3V931.3Q419.6 931.0 420.0 931.0H427.5Q427.8 931.0 427.8 931.3V931.3Z"/>
+  <path class="mark-1" d="M440.0 968.0V959.4H448.2V968.0Z"/>
+  <path class="mark-2" d="M440.0 959.4V959.4Q440.0 959.3 440.2 959.3H448.1Q448.2 959.3 448.2 959.4V959.4Z"/>
+  <path class="mark-1" d="M450.2 968.0V886.6H458.4V968.0Z"/>
+  <path class="mark-2" d="M450.2 886.6V886.6Q450.2 886.0 450.9 886.0H457.8Q458.4 886.0 458.4 886.6V886.6Z"/>
+  <path class="mark-1" d="M460.4 968.0V902.9H468.6V968.0Z"/>
+  <path class="mark-2" d="M460.4 902.9V902.9Q460.4 902.6 460.7 902.6H468.3Q468.6 902.6 468.6 902.9V902.9Z"/>
+  <path class="mark-1" d="M470.6 968.0V918.8H478.8V968.0Z"/>
+  <path class="mark-2" d="M470.6 918.8V918.8Q470.6 918.3 471.1 918.3H478.3Q478.8 918.3 478.8 918.8V918.8Z"/>
+  <path class="mark-1" d="M480.8 968.0V904.3H489.0V968.0Z"/>
+  <path class="mark-2" d="M480.8 904.3V904.3Q480.8 903.8 481.3 903.8H488.5Q489.0 903.8 489.0 904.3V904.3Z"/>
+  <path class="mark-1" d="M491.0 968.0V919.5H499.2V968.0Z"/>
+  <path class="mark-2" d="M491.0 919.5V919.5Q491.0 919.0 491.6 919.0H498.7Q499.2 919.0 499.2 919.5V919.5Z"/>
+  <path class="mark-1" d="M511.4 968.0V966.5H519.6V968.0Z"/>
+  <path class="mark-2" d="M511.4 966.5V966.5Q511.4 966.3 511.6 966.3H519.4Q519.6 966.3 519.6 966.5V966.5Z"/>
+  <path class="mark-1" d="M521.6 968.0V933.8H529.8V968.0Z"/>
+  <path class="mark-2" d="M521.6 933.8V933.8Q521.6 933.5 521.9 933.5H529.5Q529.8 933.5 529.8 933.8V933.8Z"/>
+  <path class="mark-1" d="M531.8 968.0V936.4H540.0V968.0Z"/>
+  <path class="mark-2" d="M531.8 936.4V936.4Q531.8 936.1 532.2 936.1H539.6Q540.0 936.1 540.0 936.4V936.4Z"/>
+  <path class="mark-1" d="M542.0 968.0V947.3H550.2V968.0Z"/>
+  <path class="mark-2" d="M542.0 947.3V947.3Q542.0 947.1 542.2 947.1H550.0Q550.2 947.1 550.2 947.3V947.3Z"/>
+  <path class="mark-1" d="M552.2 968.0V925.7H560.4V968.0Z"/>
+  <path class="mark-2" d="M552.2 925.7V925.7Q552.2 925.3 552.6 925.3H560.0Q560.4 925.3 560.4 925.7V925.7Z"/>
+  <path class="mark-1" d="M562.4 968.0V966.0H570.6V968.0Z"/>
+  <path class="mark-2" d="M562.4 966.0V966.0Q562.4 965.9 562.5 965.9H570.5Q570.6 965.9 570.6 966.0V966.0Z"/>
+  <path class="mark-1" d="M593.0 968.0V966.5H601.2V968.0Z"/>
+  <path class="mark-2" d="M593.0 966.5V966.5Q593.0 966.4 593.0 966.4H601.1Q601.2 966.4 601.2 966.5V966.5Z"/>
+  <path class="mark-1" d="M603.2 968.0V953.1H611.4V968.0Z"/>
+  <path class="mark-2" d="M603.2 953.1V953.1Q603.2 952.9 603.4 952.9H611.1Q611.4 952.9 611.4 953.1V953.1Z"/>
+  <path class="mark-1" d="M613.4 968.0V961.6H621.6V968.0Z"/>
+  <path class="mark-2" d="M613.4 961.6V961.6Q613.4 961.4 613.5 961.4H621.4Q621.6 961.4 621.6 961.6V961.6Z"/>
+  <path class="mark-1" d="M623.6 968.0V962.1H631.8V968.0Z"/>
+  <path class="mark-2" d="M623.6 962.1V962.1Q623.6 962.0 623.7 962.0H631.6Q631.8 962.0 631.8 962.1V962.1Z"/>
+  <path class="mark-1" d="M633.8 968.0V958.7H642.0V968.0Z"/>
+  <path class="mark-2" d="M633.8 958.7V958.7Q633.8 958.6 633.9 958.6H641.8Q642.0 958.6 642.0 958.7V958.7Z"/>
+  <path class="mark-1" d="M654.1 968.0V964.7H662.3V968.0Z"/>
+  <path class="mark-2" d="M654.1 964.7V964.7Q654.1 964.6 654.2 964.6H662.2Q662.3 964.6 662.3 964.7V964.7Z"/>
+  <path class="mark-1" d="M664.3 968.0V946.5H672.5V968.0Z"/>
+  <path class="mark-2" d="M664.3 946.5V946.5Q664.3 946.4 664.5 946.4H672.4Q672.5 946.4 672.5 946.5V946.5Z"/>
+  <path class="mark-1" d="M674.5 968.0V941.9H682.7V968.0Z"/>
+  <path class="mark-2" d="M674.5 941.9V941.9Q674.5 941.4 675.0 941.4H682.3Q682.7 941.4 682.7 941.9V941.9Z"/>
+  <path class="mark-1" d="M684.7 968.0V953.3H692.9V968.0Z"/>
+  <path class="mark-2" d="M684.7 953.3V953.3Q684.7 953.0 685.0 953.0H692.6Q692.9 953.0 692.9 953.3V953.3Z"/>
+  <path class="mark-1" d="M694.9 968.0V951.9H703.1V968.0Z"/>
+  <path class="mark-2" d="M694.9 951.9V951.9Q694.9 951.7 695.1 951.7H703.0Q703.1 951.7 703.1 951.9V951.9Z"/>
+  <path class="mark-1" d="M705.1 968.0V964.7H713.3V968.0Z"/>
+  <path class="mark-2" d="M705.1 964.7V964.7Q705.1 964.6 705.2 964.6H713.3Q713.3 964.6 713.3 964.7V964.7Z"/>
+  <text x="72" y="988" class="ink-muted">Sep&#160;5</text>
   <text x="530.8" y="988" text-anchor="middle" class="ink-muted">8.9B&#160;tokens&#160;·&#160;peak&#160;1B/day</text>
   <text x="989.6" y="988" text-anchor="end" class="ink-muted">today</text>
   <rect class="mark-1" x="72" y="1003" width="10" height="10" rx="2"/>
