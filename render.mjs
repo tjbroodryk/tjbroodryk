@@ -1,6 +1,6 @@
 // Renders terminal.svg from repos.json using live GitHub stats.
 // Usage: GITHUB_TOKEN=... node render.mjs
-import { readdir, readFile, writeFile } from 'node:fs/promises'
+import { readFile, writeFile } from 'node:fs/promises'
 import { loadTokens, themes } from './design/tokens-css.mjs'
 
 const FRESH_DAYS = 7
@@ -317,7 +317,7 @@ function chart(days, unit, series, x, top, width) {
   return { markup: [...axis, ...bars, ...labels, ...legend].join('\n  '), bottom: legendY }
 }
 
-function svg(config, groups, table, days, tokenDays) {
+function svg(config, groups, table, days) {
   const repoCount = groups.reduce((n, g) => n + g.repos.length, 0)
   const lines = [
     [['$ ', C.prompt], [config.command, C.text]],
@@ -332,18 +332,7 @@ function svg(config, groups, table, days, tokenDays) {
   const textLine = (segs, y) =>
     `<text x="${PAD_X}" y="${y}">${segs.map(([t, c]) => `<tspan class="${c}">${esc(t)}</tspan>`).join('')}</text>`
   const graph = chart(days.map(([day, n]) => [day, [n]]), 'commits', ['commits'], PAD_X, BAR_H + 36 + (lines.length - 1) * LINE_H + 28, tableW)
-  const graphs = [graph.markup]
-  let bottom = graph.bottom
-  if (tokenDays.length) {
-    const commandY = bottom + 48
-    const tokens = chart(tokenDays, 'tokens', ['cache reads', 'cache misses'], PAD_X, commandY + 28, tableW)
-    graphs.push(
-      textLine([['$ ', C.prompt], [`probe log --tokens --per day --since ${CHART_DAYS}d`, C.text]], commandY),
-      tokens.markup,
-    )
-    bottom = tokens.bottom
-  }
-  const height = Math.ceil(bottom + 24)
+  const height = Math.ceil(graph.bottom + 24)
   const text = lines.map((segs, i) => textLine(segs, BAR_H + 36 + i * LINE_H)).join('\n  ')
   // A rounded card with a wash header clipped to its top corners, holding a
   // bracketed label and a muted count: [ ~/PROJECTS ] 10.
@@ -357,32 +346,9 @@ function svg(config, groups, table, days, tokenDays) {
   <line class="edge" x1="0" x2="${width}" y1="${BAR_H + 0.5}" y2="${BAR_H + 0.5}"/>
   <text x="${PAD_X}" y="${BAR_H / 2 + 4}"><tspan class="${C.bracket} label">[ </tspan><tspan class="ink label">${esc(config.title.toUpperCase())}</tspan><tspan class="${C.bracket} label"> ]</tspan><tspan class="${C.dim} label">${esc(` ${repoCount}`)}</tspan></text>
   ${text}
-  ${graphs.join('\n  ')}
+  ${graph.markup}
 </svg>
 `
-}
-
-// Every machine's usage/<host>.json (written by usage.mjs) summed per UTC day,
-// oldest first, as [date, [cache reads, cache misses]]. Misses are uncached input
-// plus cache writes; output tokens are left out. Empty when no machine has synced yet.
-async function tokensPerDay(days) {
-  const dir = new URL('./usage/', import.meta.url)
-  const files = await readdir(dir).catch(() => [])
-  const totals = new Map()
-  for (const file of files.filter((f) => f.endsWith('.json'))) {
-    const machine = JSON.parse(await readFile(new URL(file, dir), 'utf8'))
-    for (const [day, d] of Object.entries(machine)) {
-      const [reads, misses] = totals.get(day) ?? [0, 0]
-      totals.set(day, [reads + d.cacheRead, misses + d.input + d.cacheWrite])
-    }
-  }
-  if (!totals.size) {
-    return []
-  }
-  return Array.from({ length: days }, (_, i) => {
-    const day = new Date(Date.now() - (days - 1 - i) * 86_400_000).toISOString().slice(0, 10)
-    return [day, totals.get(day) ?? [0, 0]]
-  })
 }
 
 // Without a token the private repos 404, and a partial render would overwrite the good SVG.
@@ -402,6 +368,6 @@ const [stats, days, activity] = await Promise.all([
 const groups = visibleGroups(config, stats)
 await writeFile(
   new URL('./terminal.svg', import.meta.url),
-  svg(config, groups, tableLines(config, groups, stats, activity), days, await tokensPerDay(CHART_DAYS)),
+  svg(config, groups, tableLines(config, groups, stats, activity), days),
 )
 console.log(`rendered ${groups.reduce((n, g) => n + g.repos.length, 0)} of ${repos.length} repos`)

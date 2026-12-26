@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1022" height="1108" viewBox="0 0 1022 1108" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" xml:space="preserve">
+<svg xmlns="http://www.w3.org/2000/svg" width="1022" height="892" viewBox="0 0 1022 892" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" xml:space="preserve">
   <style>
     svg { --bg:#F4EEE4;--surface:#FBF7F0;--wash:#EBE2D3;--pine:#E3CDA8;--ink:#262440;--ink-muted:#5E5869;--ink-faint:#8A8496;--rule:#D9CFC0;--edge:#D3C7B5;--edge-strong:#A99D8E;--accent:#4D4F9E;--accent-tint:#E4E3F2;--salsa:#D9513F;--salsa-deep:#A63828;--salsa-tint:#FBE3D8;--chile:#B3313E;--chile-tint:#F8E1DA;--chile-gutter:#F2CFC6;--chile-deep:#9A2433;--cilantro:#33684A;--cilantro-tint:#E2EDE3;--cilantro-gutter:#D3E4D6;--cilantro-bright:#2E9B7A;--ochre:#7E560E;--cat-1:#2E9B7A;--cat-2:#D9513F;--cat-3:#4D4F9E;--cat-4:#8E6418;--cat-5:#B0539A;--seq-1:#E4E3F2;--seq-2:#B9BAE2;--seq-3:#8C8ECB;--seq-4:#5F62B0;--seq-5:#3A3C7E;--seqg-1:#DDEFE6;--seqg-2:#A9D6C0;--seqg-3:#6DB896;--seqg-4:#2E9B7A;--seqg-5:#1D6B53;--div-neg:#D9513F;--div-neg-2:#EBA394;--div-mid:#E2DBD0;--div-pos-2:#A3A5D6;--div-pos:#4D4F9E;--chart-grid:#E6DDCE;--chart-axis:#5E5869;--focus:#4D4F9E;--live:#2E9B7A;--success:#33684A;--attention:#D9513F;--error:#B3313E; }
     @media (prefers-color-scheme: dark) { svg { --bg:#16152A;--surface:#1E1D36;--wash:#282746;--pine:#3E3826;--ink:#F4EEE4;--ink-muted:#A9A3B5;--ink-faint:#6E6884;--rule:#34324F;--edge:#3B3958;--edge-strong:#55527A;--accent:#9497EC;--accent-tint:#2A2A52;--salsa:#EE7560;--salsa-deep:#F4927F;--salsa-tint:#3D2420;--chile:#F07B86;--chile-tint:#3A1F2B;--chile-gutter:#4A2533;--chile-deep:#F59AA2;--cilantro:#6CC594;--cilantro-tint:#1C3329;--cilantro-gutter:#24402F;--cilantro-bright:#2FA882;--ochre:#D9A447;--cat-1:#2FA882;--cat-2:#E5654C;--cat-3:#7A7DDA;--cat-4:#B98A33;--cat-5:#C467B2;--seq-1:#2A2A52;--seq-2:#3E4080;--seq-3:#5A5DB0;--seq-4:#7F82D8;--seq-5:#B4B6F2;--seqg-1:#1C3329;--seqg-2:#24503F;--seqg-3:#2F7A5E;--seqg-4:#45A882;--seqg-5:#8AD8B5;--div-neg:#E5654C;--div-neg-2:#8A4B45;--div-mid:#3A3852;--div-pos-2:#4E5094;--div-pos:#7A7DDA;--chart-grid:#2C2A48;--chart-axis:#A9A3B5;--focus:#9497EC;--live:#2FA882;--success:#6CC594;--attention:#EE7560;--error:#F07B86; } }
@@ -66,10 +66,10 @@
     .mark-1 { fill: var(--cat-1) }
     .mark-2 { fill: var(--cat-2) }
   </style>
-  <clipPath id="pane"><rect x="0.5" y="0.5" width="1021" height="1107" rx="10"/></clipPath>
-  <rect class="window" x="0.5" y="0.5" width="1021" height="1107" rx="10"/>
+  <clipPath id="pane"><rect x="0.5" y="0.5" width="1021" height="891" rx="10"/></clipPath>
+  <rect class="window" x="0.5" y="0.5" width="1021" height="891" rx="10"/>
   <rect class="bar" x="0" y="0" width="1022" height="40" clip-path="url(#pane)"/>
-  <rect class="window-edge" x="0.5" y="0.5" width="1021" height="1107" rx="10"/>
+  <rect class="window-edge" x="0.5" y="0.5" width="1021" height="891" rx="10"/>
   <line class="edge" x1="0" x2="1022" y1="40.5" y2="40.5"/>
   <text x="32" y="24"><tspan class="salsa label">[ </tspan><tspan class="ink label">TJ@DEV:&#160;~/PROJECTS</tspan><tspan class="salsa label"> ]</tspan><tspan class="ink-muted label">&#160;15</tspan></text>
   <text x="32" y="76"><tspan class="cilantro prompt">$&#160;</tspan><tspan class="ink">probe&#160;run&#160;--suite&#160;tjbroodryk</tspan></text>
@@ -166,75 +166,4 @@
   <text x="72" y="868" class="ink-muted">Sep&#160;28</text>
   <text x="530.8" y="868" text-anchor="middle" class="ink-muted">467&#160;commits&#160;·&#160;peak&#160;53/day</text>
   <text x="989.6" y="868" text-anchor="end" class="ink-muted">today</text>
-  <text x="32" y="916"><tspan class="cilantro prompt">$&#160;</tspan><tspan class="ink">probe&#160;log&#160;--tokens&#160;--per&#160;day&#160;--since&#160;90d</tspan></text>
-  <line class="baseline" x1="72" x2="989.6" y1="1040" y2="1040"/>
-  <text class="ink-muted tick" x="64" y="1044" text-anchor="end">0</text>
-  <line class="grid" x1="72" x2="989.6" y1="992" y2="992"/>
-  <text class="ink-muted tick" x="64" y="996" text-anchor="end">600M</text>
-  <line class="grid" x1="72" x2="989.6" y1="944" y2="944"/>
-  <text class="ink-muted tick" x="64" y="948" text-anchor="end">1.2B</text>
-  <path class="mark-1" d="M113.8 1040.0V1038.9H122.0V1040.0Z"/>
-  <path class="mark-2" d="M113.8 1038.9V1038.9Q113.8 1038.9 113.8 1038.9H121.9Q122.0 1038.9 122.0 1038.9V1038.9Z"/>
-  <path class="mark-1" d="M154.6 1040.0V1038.7H162.8V1040.0Z"/>
-  <path class="mark-2" d="M154.6 1038.7V1038.7Q154.6 1038.7 154.6 1038.7H162.7Q162.8 1038.7 162.8 1038.7V1038.7Z"/>
-  <path class="mark-1" d="M164.8 1040.0V1027.2H173.0V1040.0Z"/>
-  <path class="mark-2" d="M164.8 1027.2V1027.2Q164.8 1026.9 165.0 1026.9H172.7Q173.0 1026.9 173.0 1027.2V1027.2Z"/>
-  <path class="mark-1" d="M175.0 1040.0V958.5H183.2V1040.0Z"/>
-  <path class="mark-2" d="M175.0 958.5V958.5Q175.0 957.9 175.6 957.9H182.5Q183.2 957.9 183.2 958.5V958.5Z"/>
-  <text class="ink value" x="179.1" y="952.92835416" text-anchor="middle">1B</text>
-  <path class="mark-1" d="M185.2 1040.0V1003.3H193.3V1040.0Z"/>
-  <path class="mark-2" d="M185.2 1003.3V1003.3Q185.2 1003.0 185.5 1003.0H193.0Q193.3 1003.0 193.3 1003.3V1003.3Z"/>
-  <path class="mark-1" d="M205.5 1040.0V1031.4H213.7V1040.0Z"/>
-  <path class="mark-2" d="M205.5 1031.4V1031.4Q205.5 1031.3 205.7 1031.3H213.6Q213.7 1031.3 213.7 1031.4V1031.4Z"/>
-  <path class="mark-1" d="M215.7 1040.0V958.6H223.9V1040.0Z"/>
-  <path class="mark-2" d="M215.7 958.6V958.6Q215.7 958.0 216.4 958.0H223.3Q223.9 958.0 223.9 958.6V958.6Z"/>
-  <path class="mark-1" d="M225.9 1040.0V974.9H234.1V1040.0Z"/>
-  <path class="mark-2" d="M225.9 974.9V974.9Q225.9 974.6 226.2 974.6H233.8Q234.1 974.6 234.1 974.9V974.9Z"/>
-  <path class="mark-1" d="M236.1 1040.0V990.8H244.3V1040.0Z"/>
-  <path class="mark-2" d="M236.1 990.8V990.8Q236.1 990.3 236.6 990.3H243.8Q244.3 990.3 244.3 990.8V990.8Z"/>
-  <path class="mark-1" d="M246.3 1040.0V976.3H254.5V1040.0Z"/>
-  <path class="mark-2" d="M246.3 976.3V976.3Q246.3 975.8 246.8 975.8H254.0Q254.5 975.8 254.5 976.3V976.3Z"/>
-  <path class="mark-1" d="M256.5 1040.0V991.5H264.7V1040.0Z"/>
-  <path class="mark-2" d="M256.5 991.5V991.5Q256.5 991.0 257.1 991.0H264.2Q264.7 991.0 264.7 991.5V991.5Z"/>
-  <path class="mark-1" d="M276.9 1040.0V1038.5H285.1V1040.0Z"/>
-  <path class="mark-2" d="M276.9 1038.5V1038.5Q276.9 1038.3 277.1 1038.3H284.9Q285.1 1038.3 285.1 1038.5V1038.5Z"/>
-  <path class="mark-1" d="M287.1 1040.0V1005.8H295.3V1040.0Z"/>
-  <path class="mark-2" d="M287.1 1005.8V1005.8Q287.1 1005.5 287.4 1005.5H295.0Q295.3 1005.5 295.3 1005.8V1005.8Z"/>
-  <path class="mark-1" d="M297.3 1040.0V1008.4H305.5V1040.0Z"/>
-  <path class="mark-2" d="M297.3 1008.4V1008.4Q297.3 1008.1 297.7 1008.1H305.1Q305.5 1008.1 305.5 1008.4V1008.4Z"/>
-  <path class="mark-1" d="M307.5 1040.0V1019.3H315.7V1040.0Z"/>
-  <path class="mark-2" d="M307.5 1019.3V1019.3Q307.5 1019.1 307.7 1019.1H315.5Q315.7 1019.1 315.7 1019.3V1019.3Z"/>
-  <path class="mark-1" d="M317.7 1040.0V997.7H325.9V1040.0Z"/>
-  <path class="mark-2" d="M317.7 997.7V997.7Q317.7 997.3 318.1 997.3H325.5Q325.9 997.3 325.9 997.7V997.7Z"/>
-  <path class="mark-1" d="M327.9 1040.0V1038.0H336.1V1040.0Z"/>
-  <path class="mark-2" d="M327.9 1038.0V1038.0Q327.9 1037.9 328.0 1037.9H336.0Q336.1 1037.9 336.1 1038.0V1038.0Z"/>
-  <path class="mark-1" d="M358.5 1040.0V1038.5H366.7V1040.0Z"/>
-  <path class="mark-2" d="M358.5 1038.5V1038.5Q358.5 1038.4 358.5 1038.4H366.6Q366.7 1038.4 366.7 1038.5V1038.5Z"/>
-  <path class="mark-1" d="M368.7 1040.0V1025.1H376.9V1040.0Z"/>
-  <path class="mark-2" d="M368.7 1025.1V1025.1Q368.7 1024.9 368.9 1024.9H376.6Q376.9 1024.9 376.9 1025.1V1025.1Z"/>
-  <path class="mark-1" d="M378.9 1040.0V1033.6H387.1V1040.0Z"/>
-  <path class="mark-2" d="M378.9 1033.6V1033.6Q378.9 1033.4 379.0 1033.4H386.9Q387.1 1033.4 387.1 1033.6V1033.6Z"/>
-  <path class="mark-1" d="M389.1 1040.0V1034.1H397.3V1040.0Z"/>
-  <path class="mark-2" d="M389.1 1034.1V1034.1Q389.1 1034.0 389.2 1034.0H397.1Q397.3 1034.0 397.3 1034.1V1034.1Z"/>
-  <path class="mark-1" d="M399.3 1040.0V1030.7H407.5V1040.0Z"/>
-  <path class="mark-2" d="M399.3 1030.7V1030.7Q399.3 1030.6 399.4 1030.6H407.3Q407.5 1030.6 407.5 1030.7V1030.7Z"/>
-  <path class="mark-1" d="M419.6 1040.0V1036.7H427.8V1040.0Z"/>
-  <path class="mark-2" d="M419.6 1036.7V1036.7Q419.6 1036.6 419.8 1036.6H427.7Q427.8 1036.6 427.8 1036.7V1036.7Z"/>
-  <path class="mark-1" d="M429.8 1040.0V1018.5H438.0V1040.0Z"/>
-  <path class="mark-2" d="M429.8 1018.5V1018.5Q429.8 1018.4 430.0 1018.4H437.9Q438.0 1018.4 438.0 1018.5V1018.5Z"/>
-  <path class="mark-1" d="M440.0 1040.0V1013.9H448.2V1040.0Z"/>
-  <path class="mark-2" d="M440.0 1013.9V1013.9Q440.0 1013.4 440.5 1013.4H447.8Q448.2 1013.4 448.2 1013.9V1013.9Z"/>
-  <path class="mark-1" d="M450.2 1040.0V1025.3H458.4V1040.0Z"/>
-  <path class="mark-2" d="M450.2 1025.3V1025.3Q450.2 1025.0 450.5 1025.0H458.1Q458.4 1025.0 458.4 1025.3V1025.3Z"/>
-  <path class="mark-1" d="M460.4 1040.0V1023.9H468.6V1040.0Z"/>
-  <path class="mark-2" d="M460.4 1023.9V1023.9Q460.4 1023.7 460.6 1023.7H468.5Q468.6 1023.7 468.6 1023.9V1023.9Z"/>
-  <path class="mark-1" d="M470.6 1040.0V1036.7H478.8V1040.0Z"/>
-  <path class="mark-2" d="M470.6 1036.7V1036.7Q470.6 1036.6 470.7 1036.6H478.8Q478.8 1036.6 478.8 1036.7V1036.7Z"/>
-  <text x="72" y="1060" class="ink-muted">Sep&#160;28</text>
-  <text x="530.8" y="1060" text-anchor="middle" class="ink-muted">8.9B&#160;tokens&#160;·&#160;peak&#160;1B/day</text>
-  <text x="989.6" y="1060" text-anchor="end" class="ink-muted">today</text>
-  <rect class="mark-1" x="72" y="1075" width="10" height="10" rx="2"/>
-  <text class="ink tick" x="88" y="1084">cache&#160;reads</text>
-  <rect class="mark-2" x="184.6" y="1075" width="10" height="10" rx="2"/>
-  <text class="ink tick" x="200.6" y="1084">cache&#160;misses</text>
 </svg>
