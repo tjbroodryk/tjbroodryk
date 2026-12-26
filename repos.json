@@ -6,11 +6,14 @@
     {
       "name": "",
       "repos": [
+        { "repo": "tjbroodryk/tracks", "what": "infra from TS code" },
+        { "repo": "tjbroodryk/junction", "what": "durable AI workflows" },
+        { "repo": "tjbroodryk/beacon", "what": "JSX, no virtual DOM" },
+        { "repo": "tjbroodryk/wedding", "what": "wedding site + admin" },
         { "repo": "tjbroodryk/herald", "what": "LLM prompt editor" },
         { "repo": "tjbroodryk/ingot", "what": "memory for agents" },
         { "repo": "coterahq/crucible", "what": "durable agent harness" },
-        { "repo": "coterahq/toon-experiment", "what": "TOON vs JSON for LLMs" },
-        { "repo": "tjbroodryk/forge", "what": "bun monorepo + mem" }
+        { "repo": "coterahq/toon-experiment", "what": "TOON vs JSON for LLMs" }
       ]
     },
     {
