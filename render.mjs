@@ -102,15 +102,24 @@ class GitHub {
       })
   }
 
-  // Counts commits by asking for one per page and reading the last page number.
-  async commitCount(repo, author) {
-    const query = author ? `&author=${author}` : ''
-    const res = await this.get(`repos/${repo}/commits?per_page=1${query}`)
-    const last = res.headers.get('link')?.match(/[?&]page=(\d+)>; rel="last"/)
-    if (last) {
-      return Number(last[1])
-    }
-    return (await res.json()).length
+  // The user's and everyone's commits on the default branch. REST can't be used to
+  // count: it leaves the last page out of its link header on some large repos.
+  async commitCounts(repo, userId) {
+    const [owner, name] = repo.split('/').map((s) => JSON.stringify(s))
+    const data = await this.graphql(`{
+      repository(owner: ${owner}, name: ${name}) {
+        defaultBranchRef { target { ... on Commit {
+          mine: history(author: { id: ${JSON.stringify(userId)} }) { totalCount }
+          total: history { totalCount }
+        } } }
+      }
+    }`)
+    const { mine, total } = data.repository.defaultBranchRef.target
+    return { mine: mine.totalCount, total: total.totalCount }
+  }
+
+  async userId(user) {
+    return (await this.graphql(`{ user(login: ${JSON.stringify(user)}) { id } }`)).user.id
   }
 
   async graphql(query) {
@@ -149,13 +158,12 @@ class GitHub {
     )
   }
 
-  async stats(repo, user) {
-    const info = await (await this.get(`repos/${repo}`)).json()
-    const [mine, total] = await Promise.all([
-      this.commitCount(repo, user),
-      this.commitCount(repo),
+  async stats(repo, userId) {
+    const [info, counts] = await Promise.all([
+      this.get(`repos/${repo}`).then((res) => res.json()),
+      this.commitCounts(repo, userId),
     ])
-    return { info, mine, total }
+    return { info, ...counts }
   }
 }
 
@@ -360,8 +368,9 @@ if (!process.env.GITHUB_TOKEN) {
 const config = JSON.parse(await readFile(new URL('./repos.json', import.meta.url), 'utf8'))
 const github = new GitHub(process.env.GITHUB_TOKEN)
 const repos = config.groups.flatMap((g) => g.repos.map((r) => r.repo))
+const userId = await github.userId(config.user)
 const [stats, days, activity] = await Promise.all([
-  Promise.all(repos.map(async (r) => [r, await github.stats(r, config.user)])).then((s) => new Map(s)),
+  Promise.all(repos.map(async (r) => [r, await github.stats(r, userId)])).then((s) => new Map(s)),
   github.commitsPerWeekday(repos, config.user, CHART_DAYS),
   github.activity(repos, config.user),
 ])
